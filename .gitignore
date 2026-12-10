@@ -1,0 +1,6 @@
+.claude/
+.vercel/
+Thumbs.db
+.DS_Store
+.omc/
+art/creatures/out/

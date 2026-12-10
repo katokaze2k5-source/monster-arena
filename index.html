@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MONSTER ARENA — Đấu Trường Quái Thú</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<h1 class="title">MONSTER ARENA</h1>
+<div class="subtitle">Đấu trường quái thú theo lượt</div>
+
+<div class="wrap" id="app"></div>
+<button class="speed-fab" id="speedBtn" title="Tốc độ hoạt ảnh">⏩ x1</button>
+
+<!-- Thứ tự nạp: dữ liệu -> lõi -> giao diện -> luật chơi -> khởi động -->
+<script src="js/data/types.js"></script>
+<script src="js/data/icons.js"></script>
+<script src="js/data/creatures.js"></script>
+<script src="js/data/moves.js"></script>
+<script src="js/data/items.js"></script>
+<script src="js/core/state.js"></script>
+<script src="js/core/save.js"></script>
+<script src="js/core/stats.js"></script>
+<script src="js/core/capture.js"></script>
+<script src="js/core/move-effects.js"></script>
+<script src="js/ui/render.js"></script>
+<script src="js/ui/select.js"></script>
+<script src="js/ui/radar.js"></script>
+<script src="js/ui/move-ui.js"></script>
+<script src="js/ui/battle-ui.js"></script>
+<script src="js/ui/typechart.js"></script>
+<script src="js/ui/fx.js"></script>
+<script src="js/ui/move-fx.js"></script>
+<script src="js/ui/roundclear.js"></script>
+<script src="js/ui/end.js"></script>
+<script src="js/game/run.js"></script>
+<script src="js/game/turn.js"></script>
+<script src="js/game/single-battle.js"></script>
+<script src="js/game/multi-battle.js"></script>
+<script src="js/game/catch-battle.js"></script>
+<script src="js/game/learn.js"></script>
+<script src="js/main.js"></script>
+<script type="module" src="js/ui/pixelfx-player.js"></script>
+</body>
+</html>
